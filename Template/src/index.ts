@@ -1,9 +1,16 @@
-let marks: number[] = [80, 90, 75];
+//Array
+let marks : number[] = [70,75,80];
 
-const marksList = document.getElementById('marksList') as HTMLElement;
+const markList = document.getElementById("markList") as HTMLElement;
 
-marks.forEach((m) => {
-  let li = document.createElement('li');
-  li.innerText = m.toString();
-  marksList.appendChild(li);
+marks.forEach(m=>{
+    let li = document.createElement("li");
+    li.innerText = m.toString();
+    markList.appendChild(li);
 });
+
+
+
+//  array       for in
+// object       for of
+//elements      forEach
